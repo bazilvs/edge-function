@@ -25,3 +25,21 @@ data:
         action:
           type: selectAemOrigin
           originName: edgefunction-my-edge-function
+ 
+      - name: form-submit-route
+        when: { reqProperty: path, equals: "/api/form-submit" }
+        action:
+          type: selectAemOrigin
+          originName: edgefunction-my-edge-function
+          skipCache: true
+      
+      - name: tagged-pages-api-route
+        when:
+          reqProperty: path
+          equals: "/api/tagged-pages"
+        action:
+          type: selectAemOrigin
+          originName: edgefunction-my-edge-function
+          skipCache: true
+
+      

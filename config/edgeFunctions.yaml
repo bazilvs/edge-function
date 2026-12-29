@@ -3,6 +3,8 @@ version: "1"
 data:
   functions:
     - name: my-edge-function
+      kvs: true
+
   # Uncomment to enable secrets
   # secrets:
   #   - key: API_TOKEN
